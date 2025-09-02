@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome European Dynamics - Notice & Tender Do(1)",
+  "Type": "Screen",
+  "Id": "UttyMP6ztkqDJ01ZcyUJQw",
+  "Reference": "r4CcKDcv1U6VLnJpde4yng/UttyMP6ztkqDJ01ZcyUJQw",
+  "ParentRef": "r4CcKDcv1U6VLnJpde4yng/bFJpbBRHM0eWUHPmG1bJRQ",
+  "Created": "2025-09-02T13:00:17.205035Z",
+  "Updated": "2025-09-02T13:00:17.205035Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

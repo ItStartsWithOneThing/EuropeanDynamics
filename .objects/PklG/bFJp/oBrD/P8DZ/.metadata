@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Download Zip file",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "P8DZVlKytEqt3kpQfRCTCw",
+  "Reference": "r4CcKDcv1U6VLnJpde4yng/P8DZVlKytEqt3kpQfRCTCw",
+  "ParentRef": "r4CcKDcv1U6VLnJpde4yng/oBrDi5Aj_0y0gLuI5juuiQ",
+  "Created": "2025-09-01T13:53:20.1960738Z",
+  "Updated": "2025-09-01T20:08:07.6194379Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

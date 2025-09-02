@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="toGKPw08VUSFTuXPR2Sxhg" Reference="r4CcKDcv1U6VLnJpde4yng/P8DZVlKytEqt3kpQfRCTCw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="etenders.gov.ie/epps/cft/prepareAnonymousDownload.do" CVScreenId="5dcafd84-adb7-4090-b0b6-cd6f2297b37c" ContentHash="5vadN00-RkWNFgUPmEkNXA" CvElementArea="487, 279, 309, 46" CvTextArea="504, 292, 275, 17" CvTextArgument="PROCEED WITHOUT ASSOCIATION" CvType="Button" DesignTimeRectangle="337, 398, 304, 43" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Proceed without association' tag='BUTTON' /&gt;" Guid="1c79ac69-353b-4076-94eb-3e5047d67d0d" Reference="r4CcKDcv1U6VLnJpde4yng/P8DZVlKytEqt3kpQfRCTCw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='About' title='Notice &amp;amp; Tender Documents' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7b116f18f25cd4c45335f8362b62fa55.png" xmlns="">0iKPNz5sm-ES9LvLhMEG0oQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

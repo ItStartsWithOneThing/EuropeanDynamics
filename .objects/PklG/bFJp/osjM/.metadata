@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome European Dynamics - Advanced search(1)",
+  "Type": "Screen",
+  "Id": "osjMdMVK_0irlzvuke2Neg",
+  "Reference": "r4CcKDcv1U6VLnJpde4yng/osjMdMVK_0irlzvuke2Neg",
+  "ParentRef": "r4CcKDcv1U6VLnJpde4yng/bFJpbBRHM0eWUHPmG1bJRQ",
+  "Created": "2025-08-25T18:37:29.1835761Z",
+  "Updated": "2025-08-25T18:37:29.1835761Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

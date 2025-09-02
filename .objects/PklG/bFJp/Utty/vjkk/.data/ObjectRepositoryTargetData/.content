@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JPpMwzjJ8ky_ykj-tGyGOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="etenders.gov.ie/epps/cft/listContractDocuments.do" CVScreenId="98dfcf41-42b3-469e-8e79-7a4e3507e503" CvElementArea="487, 344, 309, 47" CvTextArea="504, 357, 275, 17" CvTextArgument="PROCEED WITHOUT ASSOCIATION" CvType="Button" DesignTimeRectangle="489, 345, 305, 44" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Proceed without association' tag='BUTTON' /&gt;" Guid="d94c4ef0-3359-4ea0-9ec9-b530093e6fe1" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='About' title='Notice &amp;amp; Tender Documents' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="77af0c2728b2adca001e8c7146dfd61c.png" xmlns="">0HGDtZFAqUEek8sQYGJE_pg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

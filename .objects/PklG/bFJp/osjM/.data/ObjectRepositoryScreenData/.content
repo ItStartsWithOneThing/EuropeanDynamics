@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="WlCnyxGESUm_Z2_uAKSViA" Reference="r4CcKDcv1U6VLnJpde4yng/osjMdMVK_0irlzvuke2Neg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" BrowserType="Chrome" ContentHash="x70XjDP61UiZ7DOVox2M6w" Reference="r4CcKDcv1U6VLnJpde4yng/osjMdMVK_0irlzvuke2Neg" Selector="&lt;html title='European Dynamics - Advanced search' app='chrome.exe' /&gt;" Url="https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=cftFTS&amp;latest=true" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <imageRef attrName="InformativeScreenshot" originalValue="68eaea132b6179fe59b24c48e49c1bd7.jpg" xmlns="">0ScxOjUn8FkqqHgj2WBkMjw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,147 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|dnef6d4EdNLngGJxdcE61iWs41OPMkUiozTl1Ik8do",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Title",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Url",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "ResourceId",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Info",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Info Src",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Info Alt Text",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "DatePublished",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "SubmissionDeadline",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "PDFUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|QZHSqbuRsAY2WFPrUrHp3OqWjeNDe6ajFYYfjpXDE",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|QG7N0RXKdkxeCXq4WeGtHAXkKmYtF2bhk2q8Tt4xz7I",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Title",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Url",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "ResourceId",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Description",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "DatePublished",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "SubmissionDeadline",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "PDFUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|ATRHBKCpAnxsh9q4pwjtAtEdOvU7dlLZ2wDsNZPOOU",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 3,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|QxQoeYmZIWtHG2C0CkRb3oq4py6nSirTorwj93dn1Q0",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Title",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Url",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "ResourceId",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Description",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "PublicationDate",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "SubmissionDeadline",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "PDFUrl",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric`1_2|DataTable|whFPkcrz1l6nq60zKS8zImz1pGHQpqBbkDDm6NWmXh8",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    }
+  ]
+}

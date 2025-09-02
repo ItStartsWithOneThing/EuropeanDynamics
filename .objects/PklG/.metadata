@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome European Dynamics - Advanced search",
+  "Type": "App",
+  "Id": "PklGBIsaDE2OLvjZUfMWiQ",
+  "Reference": "r4CcKDcv1U6VLnJpde4yng/PklGBIsaDE2OLvjZUfMWiQ",
+  "Created": "2025-08-25T18:33:28.5057222Z",
+  "Updated": "2025-08-25T18:33:28.5057222Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

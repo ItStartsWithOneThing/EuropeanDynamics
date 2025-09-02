@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Extract Table",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "ctv30hCXJ0ODGShl1Ldh3Q",
+  "Reference": "r4CcKDcv1U6VLnJpde4yng/ctv30hCXJ0ODGShl1Ldh3Q",
+  "ParentRef": "r4CcKDcv1U6VLnJpde4yng/osjMdMVK_0irlzvuke2Neg",
+  "Created": "2025-08-25T20:42:01.6793302Z",
+  "Updated": "2025-08-28T19:16:00.8063029Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

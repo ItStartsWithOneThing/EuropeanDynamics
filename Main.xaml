@@ -1,0 +1,929 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:njl="clr-namespace:Newtonsoft.Json.Linq;assembly=Newtonsoft.Json" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:sc="clr-namespace:System.Collections;assembly=System.Private.CoreLib" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable3" xmlns:sd1="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:si="clr-namespace:System.IO;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:upr="clr-namespace:UiPath.Platform.ResourceHandling;assembly=UiPath.Platform" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>System.Dynamic</x:String>
+      <x:String>System.Collections.Specialized</x:String>
+      <x:String>UiPath.Web.Activities</x:String>
+      <x:String>System.Text.Json.Nodes</x:String>
+      <x:String>System.Text.Json</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Xml.ReaderWriter</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>System.Collections.Specialized</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Text.Json</AssemblyReference>
+      <AssemblyReference>System.Text.Encoding.CodePages</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Извлечь данные с веб-сайта, отфильтровать их и загрузить файлы" DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="670.6,2932.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Default="TendersDocuments" Name="tenderDocumentsFolderName" />
+      <Variable x:TypeArguments="x:String" Name="tenderDocumentsFolderPath">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_162" xml:space="preserve">Path.Combine(
+    Environment.CurrentDirectory, 
+    tenderDocumentsFolderName
+)</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="browserDownloadFolderPath">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_155" xml:space="preserve">Path.Combine(
+    Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), 
+    "Downloads"
+)</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="sd1:DataTable" Name="resultData">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_130">new DataTable()</CSharpValue>
+        </Variable.Default>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome European Dynamics - Advanced search" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="482.4,1462.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="03d8a80c-2883-4255-aa3b-c29431ba3da8" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Сделать" sap:VirtualizedContainerService.HintSize="511.2,1389.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="s:DateTime" Name="lastTenderPublicationDate">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="s:DateTime" sap2010:WorkflowViewState.IdRef="CSharpValue`1_133">DateTime.MinValue</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="sd1:DataTable" Name="filteredDataByTitle">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_134">new DataTable()</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="scg:List(x:String)" Name="keyWords">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="scg:List(x:String)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_135">new List&lt;string&gt;()</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="sd1:DataTable" Name="filteredDataByDescription">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_136">new DataTable()</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="sd1:DataTable" Name="filteredDataByKeyWords">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_137">new DataTable()</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="x:Boolean" Default="False" Name="isTendersFileExist" />
+              <Variable x:TypeArguments="x:String" Default="Sheet1" Name="sheetName" />
+              <Variable x:TypeArguments="sd1:DataTable" Name="existingData">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_138">new DataTable()</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="sd:DataTable3" Name="extractedData">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="sd:DataTable3" sap2010:WorkflowViewState.IdRef="CSharpValue`1_139">null</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="s:String[]" Name="dateFormats">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="s:String[]" sap2010:WorkflowViewState.IdRef="CSharpValue`1_140">new string[] {"dd.MM.yyyy HH:mm:ss", "dd/MM/yyyy HH:mm:ss", "dd.MM.yyyy", "dd/MM/yyyy", "dd-MM-yyyyTHH:mm:ss"}</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="x:Int32" Default="1" Name="lastRow" />
+              <Variable x:TypeArguments="x:String" Default="KeyWords.json" Name="keyWordsFileName" />
+              <Variable x:TypeArguments="upr:ILocalResource" Name="keyWordsLocalResource">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="upr:ILocalResource" sap2010:WorkflowViewState.IdRef="CSharpValue`1_141">null</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="x:String" Name="keyWordsJsonString">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_142">string.Empty</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="njl:JObject" Name="keyWordsJsonObject">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="njl:JObject" sap2010:WorkflowViewState.IdRef="CSharpValue`1_143">new JObject()</CSharpValue>
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="x:String" Default="Tenders.xlsx" Name="tendersFileName" />
+              <Variable x:TypeArguments="x:String" Name="absoluteTenderFilePath">
+                <Variable.Default>
+                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_144">Path.Combine(Environment.CurrentDirectory, tendersFileName)</CSharpValue>
+                </Variable.Default>
+              </Variable>
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractDataGeneric x:TypeArguments="sd:DataTable3" ContinueOnError="True" DisplayName="Extract data from web-site" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Title'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Url'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;true&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='ResourceId'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column3' Name='Description'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column4' Name='PublicationDate'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column5' Name='SubmissionDeadline'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column7' Name='PDFUrl'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='tr' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext' name2='Column1' attr2='href'&gt;&lt;webctrl tag='tr' /&gt;&lt;webctrl tag='td' idx='2' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column2' attr='fulltext'&gt;&lt;webctrl tag='tr' /&gt;&lt;webctrl tag='td' idx='3' /&gt;&lt;/column&gt;&lt;column exact='0' name='Column3' attr='title'&gt;&lt;webctrl tag='tr' /&gt;&lt;webctrl tag='td' idx='5' /&gt;&lt;webctrl tag='img' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column4' attr='fulltext'&gt;&lt;webctrl tag='tr' /&gt;&lt;webctrl tag='td' idx='6' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column5' attr='fulltext'&gt;&lt;webctrl tag='tr' /&gt;&lt;webctrl tag='td' idx='7' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column7' attr='href'&gt;&lt;webctrl tag='tr' /&gt;&lt;webctrl tag='td' idx='10' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='img' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="480.8,48.8" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_2" LimitExtractionTo="Page" MaximumResults="10" ScopeIdentifier="03d8a80c-2883-4255-aa3b-c29431ba3da8" Version="V5">
+              <uix:NExtractDataGeneric.ExtractedData>
+                <OutArgument x:TypeArguments="sd:DataTable3">
+                  <CSharpReference x:TypeArguments="sd:DataTable3" sap2010:WorkflowViewState.IdRef="CSharpReference`1_13">extractedData</CSharpReference>
+                </OutArgument>
+              </uix:NExtractDataGeneric.ExtractedData>
+              <uix:NExtractDataGeneric.NextLink>
+                <uix:TargetAnchorable BrowserURL="etenders.gov.ie/epps/quickSearchAction.do" CVScreenId="e1aacf01-704f-4ee0-88ee-37c95dbe4039" CvElementArea="1768, 599, 22, 25" CvType="ArrowButton" DesignTimeRectangle="1775, 599, 9, 25" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl idx='2' parentid='nextNav' tag='I' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='nextNav' tag='I' class='fa fa-angle-right' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d270f391-94da-4a78-9585-6ded99d1cd88" ScopeSelectorArgument="&lt;html app='chrome.exe' title='European Dynamics - Advanced search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NExtractDataGeneric.NextLink>
+              <uix:NExtractDataGeneric.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=cftFTS&amp;latest=true" ContentHash="kYJkk_KKek28CIV-IjqDvQ" DesignTimeRectangle="67, 770, 1786, 873" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl id='T01' tag='TABLE' /&gt;&lt;webctrl tag='TBODY' /&gt;" Guid="ff121ca6-b483-4721-8609-3d17d92940e1" InformativeScreenshot="1cd60d0af957de5bb9c1a2861a1c7068.png" Reference="r4CcKDcv1U6VLnJpde4yng/ctv30hCXJ0ODGShl1Ldh3Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='European Dynamics - Advanced search' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" />
+              </uix:NExtractDataGeneric.Target>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NExtractDataGeneric>
+            <If sap:VirtualizedContainerService.HintSize="480.8,682.4" sap2010:WorkflowViewState.IdRef="If_1">
+              <If.Condition>
+                <InArgument x:TypeArguments="x:Boolean">
+                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_30">extractedData != null</CSharpValue>
+                </InArgument>
+              </If.Condition>
+              <If.Then>
+                <Sequence DisplayName="Then filter extractedData with key words" sap:VirtualizedContainerService.HintSize="510.4,463.2" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Sequence DisplayName="Read Key words from Json file" sap:VirtualizedContainerService.HintSize="480,268" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:PathExists Exists="{x:Null}" DisplayName="Path Exists" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="PathExists_1" PathType="File">
+                      <ui:PathExists.Path>
+                        <InArgument x:TypeArguments="x:String">
+                          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_95">Path.Combine(Environment.CurrentDirectory, keyWordsFileName)</CSharpValue>
+                        </InArgument>
+                      </ui:PathExists.Path>
+                      <ui:PathExists.Resource>
+                        <OutArgument x:TypeArguments="upr:ILocalResource">
+                          <CSharpReference x:TypeArguments="upr:ILocalResource" sap2010:WorkflowViewState.IdRef="CSharpReference`1_20">keyWordsLocalResource</CSharpReference>
+                        </OutArgument>
+                      </ui:PathExists.Resource>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:PathExists>
+                    <ui:ReadTextFile FileName="{x:Null}" ContinueOnError="False" DisplayName="Read Text File" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="ReadTextFile_1">
+                      <ui:ReadTextFile.Content>
+                        <OutArgument x:TypeArguments="x:String">
+                          <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_21">keyWordsJsonString</CSharpReference>
+                        </OutArgument>
+                      </ui:ReadTextFile.Content>
+                      <ui:ReadTextFile.File>
+                        <InArgument x:TypeArguments="upr:IResource">
+                          <CSharpValue x:TypeArguments="upr:IResource" sap2010:WorkflowViewState.IdRef="CSharpValue`1_93">keyWordsLocalResource</CSharpValue>
+                        </InArgument>
+                      </ui:ReadTextFile.File>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:ReadTextFile>
+                    <ui:DeserializeJson x:TypeArguments="njl:JObject" JsonSample="{x:Null}" DisplayName="Deserialize JSON" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="DeserializeJson`1_1">
+                      <ui:DeserializeJson.JsonObject>
+                        <OutArgument x:TypeArguments="njl:JObject">
+                          <CSharpReference x:TypeArguments="njl:JObject" sap2010:WorkflowViewState.IdRef="CSharpReference`1_22">keyWordsJsonObject</CSharpReference>
+                        </OutArgument>
+                      </ui:DeserializeJson.JsonObject>
+                      <ui:DeserializeJson.JsonString>
+                        <InArgument x:TypeArguments="x:String">
+                          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_87">keyWordsJsonString</CSharpValue>
+                        </InArgument>
+                      </ui:DeserializeJson.JsonString>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:DeserializeJson>
+                    <Assign DisplayName="key words json object to key words List" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="Assign_10">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="scg:List(x:String)">
+                          <CSharpReference x:TypeArguments="scg:List(x:String)" sap2010:WorkflowViewState.IdRef="CSharpReference`1_24">keyWords</CSharpReference>
+                        </OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="scg:List(x:String)">
+                          <CSharpValue x:TypeArguments="scg:List(x:String)" sap2010:WorkflowViewState.IdRef="CSharpValue`1_105">keyWordsJsonObject["KeyWords"].ToObject&lt;List&lt;string&gt;&gt;()</CSharpValue>
+                        </InArgument>
+                      </Assign.Value>
+                    </Assign>
+                  </Sequence>
+                  <Assign DisplayName="Filter extracted data by Title - filteredDataByTitle" sap:VirtualizedContainerService.HintSize="480,48.8" sap2010:WorkflowViewState.IdRef="Assign_1">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpReference x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_6">filteredDataByTitle</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_106" xml:space="preserve">extractedData.AsEnumerable()
+    .Where(r =&gt; keyWords.Any(k =&gt; 
+        (r.Field&lt;string&gt;("Title") ?? string.Empty)
+            .ToLower()
+            .Contains(k.ToLower())
+    )).Any() 
+? 
+extractedData.AsEnumerable()
+    .Where(r =&gt; keyWords.Any(k =&gt; 
+        (r.Field&lt;string&gt;("Title") ?? string.Empty)
+            .ToLower()
+            .Contains(k.ToLower())
+    )).CopyToDataTable()
+:
+new DataTable()</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign DisplayName="Filter extracted data by Description - filteredDataByDescription" sap:VirtualizedContainerService.HintSize="480,48.8" sap2010:WorkflowViewState.IdRef="Assign_2">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpReference x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_7">filteredDataByDescription</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_58" xml:space="preserve">extractedData.AsEnumerable()
+    .Where(r =&gt; keyWords.Any(k =&gt; 
+        (r.Field&lt;string&gt;("Description") ?? string.Empty)
+            .ToLower()
+            .Contains(k.ToLower())
+    )).Any()
+?
+extractedData.AsEnumerable()
+    .Where(r =&gt; keyWords.Any(k =&gt; 
+        (r.Field&lt;string&gt;("Description") ?? string.Empty)
+            .ToLower()
+            .Contains(k.ToLower())
+    )).CopyToDataTable()
+:
+new DataTable()</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign DisplayName="Merge filteredDataByTitle with filteredDataByDescription - filteredDataByKeyWords" sap:VirtualizedContainerService.HintSize="480,48.8" sap2010:WorkflowViewState.IdRef="Assign_3">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpReference x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_8">filteredDataByKeyWords</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_107" xml:space="preserve">filteredDataByTitle.AsEnumerable()
+	.UnionBy(filteredDataByDescription.AsEnumerable(), x =&gt; x.Field&lt;string&gt;("ResourceId"))
+	.Any()
+?
+filteredDataByTitle.AsEnumerable()
+	.UnionBy(filteredDataByDescription.AsEnumerable(), x =&gt; x.Field&lt;string&gt;("ResourceId"))
+	.CopyToDataTable()
+:
+new DataTable()</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="480,146.4" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Warn">
+                    <ui:LogMessage.Message>
+                      <InArgument x:TypeArguments="x:Object">
+                        <CSharpValue x:TypeArguments="x:Object" sap2010:WorkflowViewState.IdRef="CSharpValue`1_33">"No data retreived from a web-page"</CSharpValue>
+                      </InArgument>
+                    </ui:LogMessage.Message>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </ui:LogMessage>
+                  <Throw sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="Throw_1">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <InArgument x:TypeArguments="s:Exception">
+                      <CSharpValue x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="CSharpValue`1_34">new ArgumentException("No data retreived from a web-page")</CSharpValue>
+                    </InArgument>
+                  </Throw>
+                </Sequence>
+              </If.Else>
+            </If>
+            <Assign DisplayName="Check if resulting file exist - isTendersFileExist" sap:VirtualizedContainerService.HintSize="480.8,48.8" sap2010:WorkflowViewState.IdRef="Assign_4">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:Boolean">
+                  <CSharpReference x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpReference`1_9">isTendersFileExist</CSharpReference>
+                </OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:Boolean">
+                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_37">System.IO.File.Exists(absoluteTenderFilePath)</CSharpValue>
+                </InArgument>
+              </Assign.Value>
+            </Assign>
+            <If sap:VirtualizedContainerService.HintSize="480.8,560.8" sap2010:WorkflowViewState.IdRef="If_2">
+              <If.Condition>
+                <InArgument x:TypeArguments="x:Boolean">
+                  <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_38">isTendersFileExist</CSharpValue>
+                </InArgument>
+              </If.Condition>
+              <If.Then>
+                <Sequence DisplayName="Then Append new data to existing data" sap:VirtualizedContainerService.HintSize="480,341.6" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:ReadRange Range="{x:Null}" WorkbookPathResource="{x:Null}" AddHeaders="True" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="ReadRange_1">
+                    <ui:ReadRange.DataTable>
+                      <OutArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpReference x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_10">existingData</CSharpReference>
+                      </OutArgument>
+                    </ui:ReadRange.DataTable>
+                    <ui:ReadRange.SheetName>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_47">sheetName</CSharpValue>
+                      </InArgument>
+                    </ui:ReadRange.SheetName>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:ReadRange.WorkbookPath>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_97">tendersFileName</CSharpValue>
+                      </InArgument>
+                    </ui:ReadRange.WorkbookPath>
+                  </ui:ReadRange>
+                  <Assign DisplayName="Retreive last tender date from an existing file data - lastTenderPublicationDate" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="Assign_5">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="s:DateTime">
+                        <CSharpReference x:TypeArguments="s:DateTime" sap2010:WorkflowViewState.IdRef="CSharpReference`1_11">lastTenderPublicationDate</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="s:DateTime">
+                        <CSharpValue x:TypeArguments="s:DateTime" sap2010:WorkflowViewState.IdRef="CSharpValue`1_79" xml:space="preserve">existingData.AsEnumerable()
+    .Select(r =&gt; DateTime.ParseExact(
+        (r.Field&lt;string&gt;("PublicationDate") == null || r.Field&lt;string&gt;("PublicationDate") == string.Empty) ? "01.01.0001 00:00:00" : r.Field&lt;string&gt;("PublicationDate"),
+        dateFormats,
+        System.Globalization.CultureInfo.InvariantCulture,
+        System.Globalization.DateTimeStyles.None)
+    )
+    .Max()</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign DisplayName="Filter data by last existing Publication date - resultData" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="Assign_7">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpReference x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_25">resultData</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_76" xml:space="preserve">filteredDataByKeyWords.AsEnumerable()
+    .Where(r =&gt; 
+		DateTime.ParseExact(
+			r.Field&lt;string&gt;("PublicationDate") ?? DateTime.Now.ToString(dateFormats[0]), 
+			dateFormats, 
+			CultureInfo.InvariantCulture, 
+			DateTimeStyles.None) &gt; lastTenderPublicationDate)
+	.Any()
+?
+filteredDataByKeyWords.AsEnumerable()
+    .Where(r =&gt; 
+		DateTime.ParseExact(
+			r.Field&lt;string&gt;("PublicationDate") ?? DateTime.Now.ToString(dateFormats[0]), 
+			dateFormats, 
+			CultureInfo.InvariantCulture, 
+			DateTimeStyles.None) &gt; lastTenderPublicationDate)
+	.CopyToDataTable()
+:
+new DataTable()</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign DisplayName="Find last row - lastRow" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="Assign_9">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">
+                        <CSharpReference x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpReference`1_15">lastRow</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">
+                        <CSharpValue x:TypeArguments="x:Int32" sap2010:WorkflowViewState.IdRef="CSharpValue`1_77">existingData.Rows.Count + 2</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <ui:WriteCell WorkbookPathResource="{x:Null}" DisplayName="Write Separator" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="WriteCell_3" Text="-">
+                    <ui:WriteCell.Cell>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_73">$"A{lastRow}"</CSharpValue>
+                      </InArgument>
+                    </ui:WriteCell.Cell>
+                    <ui:WriteCell.SheetName>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_74">sheetName</CSharpValue>
+                      </InArgument>
+                    </ui:WriteCell.SheetName>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:WriteCell.WorkbookPath>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_98">tendersFileName</CSharpValue>
+                      </InArgument>
+                    </ui:WriteCell.WorkbookPath>
+                  </ui:WriteCell>
+                  <ui:AppendRange WorkbookPathResource="{x:Null}" DisplayName="Append Range Workbook" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="AppendRange_1">
+                    <ui:AppendRange.DataTable>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_52">resultData</CSharpValue>
+                      </InArgument>
+                    </ui:AppendRange.DataTable>
+                    <ui:AppendRange.SheetName>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_51">sheetName</CSharpValue>
+                      </InArgument>
+                    </ui:AppendRange.SheetName>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:AppendRange.WorkbookPath>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_99">tendersFileName</CSharpValue>
+                      </InArgument>
+                    </ui:AppendRange.WorkbookPath>
+                  </ui:AppendRange>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else Create new xlsx file and write data" sap:VirtualizedContainerService.HintSize="480,146.4" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign DisplayName="Copy filteredDataByKeyWords to resultData" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="Assign_8">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpReference x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpReference`1_26">resultData</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_61" xml:space="preserve">filteredDataByKeyWords.AsEnumerable()
+	.Any()
+?
+filteredDataByKeyWords.AsEnumerable()
+	.CopyToDataTable()
+:
+new DataTable()</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <ui:WriteRange StartingCell="{x:Null}" WorkbookPathResource="{x:Null}" DisplayName="Write Range Workbook" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="WriteRange_1">
+                    <ui:WriteRange.DataTable>
+                      <InArgument x:TypeArguments="sd1:DataTable">
+                        <CSharpValue x:TypeArguments="sd1:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_62">resultData</CSharpValue>
+                      </InArgument>
+                    </ui:WriteRange.DataTable>
+                    <ui:WriteRange.SheetName>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_50">sheetName</CSharpValue>
+                      </InArgument>
+                    </ui:WriteRange.SheetName>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:WriteRange.WorkbookPath>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_100">tendersFileName</CSharpValue>
+                      </InArgument>
+                    </ui:WriteRange.WorkbookPath>
+                  </ui:WriteRange>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Chrome" ContentHash="WlCnyxGESUm_Z2_uAKSViA" InformativeScreenshot="68eaea132b6179fe59b24c48e49c1bd7.jpg" Reference="r4CcKDcv1U6VLnJpde4yng/osjMdMVK_0irlzvuke2Neg" Selector="&lt;html title='European Dynamics - Advanced search' app='chrome.exe' /&gt;" Url="https://www.etenders.gov.ie/epps/quickSearchAction.do?searchType=cftFTS&amp;latest=true" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <If sap:VirtualizedContainerService.HintSize="482.4,1446.4" sap2010:WorkflowViewState.IdRef="If_3">
+      <If.Condition>
+        <InArgument x:TypeArguments="x:Boolean">
+          <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_126">resultData.AsEnumerable().Any()</CSharpValue>
+        </InArgument>
+      </If.Condition>
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="512,1276.8" sap2010:WorkflowViewState.IdRef="Sequence_10">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:CreateDirectory ContinueOnError="{x:Null}" Output="{x:Null}" DisplayName="Create Folder" sap:VirtualizedContainerService.HintSize="481.6,48.8" sap2010:WorkflowViewState.IdRef="CreateDirectory_1">
+            <ui:CreateDirectory.Path>
+              <InArgument x:TypeArguments="x:String">
+                <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_149">tenderDocumentsFolderPath</CSharpValue>
+              </InArgument>
+            </ui:CreateDirectory.Path>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:CreateDirectory>
+          <ui:ForEach x:TypeArguments="sd1:DataRow" CurrentIndex="{x:Null}" DisplayName="For Each currentDataRow" sap:VirtualizedContainerService.HintSize="481.6,1179.2" sap2010:WorkflowViewState.IdRef="ForEach`1_1">
+            <ui:ForEach.Body>
+              <ActivityAction x:TypeArguments="sd1:DataRow">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="sd1:DataRow" Name="currentDataRow" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="511.2,1106.4" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:String" Name="currentResourceId">
+                      <Variable.Default>
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_145">string.Empty</CSharpValue>
+                      </Variable.Default>
+                    </Variable>
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign DisplayName="Assign Current resource Id - currentResourceId" sap:VirtualizedContainerService.HintSize="480.8,48.8" sap2010:WorkflowViewState.IdRef="Assign_11">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">
+                        <CSharpReference x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpReference`1_27">currentResourceId</CSharpReference>
+                      </OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_118">currentDataRow.Field&lt;string&gt;("ResourceId") ?? string.Empty</CSharpValue>
+                      </InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Tender's documents list" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="480.8,170.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" OpenMode="Always" ScopeGuid="e06204a8-1e2d-43c2-9a8f-4faa74cadb9c" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Сделать" sap:VirtualizedContainerService.HintSize="480,97.6" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DelayBefore="1" DisplayName="Click 'Download Zip file'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="e06204a8-1e2d-43c2-9a8f-4faa74cadb9c" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="etenders.gov.ie/epps/cft/listContractDocuments.do" CVScreenId="098cafe2-5b2a-478a-88fe-d9a42e7cf3a2" ContentHash="Z03Go5ikwUeL5nEq4KpbWQ" CvElementArea="1479, 775, 199, 46" CvTextArea="1495, 787, 167, 17" CvTextArgument="DOWNLOAD ZIP FILE" CvType="Button" DesignTimeRectangle="1481, 777, 196, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl parentid='main-container' parentname='contractDocForm' tag='BUTTON' /&gt;" Guid="8ff5c3f1-fc47-472e-beec-8e25a334c59b" InformativeScreenshot="e421f62534332987672bd2c7c0ed31e7.png" Reference="r4CcKDcv1U6VLnJpde4yng/9nRdxmTklEeTGBI7LcwGXg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='European Dynamics - Notice &amp;amp; Tender Documents' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NClick>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="BUJ4CPNRIU-0_CiM3AAxUw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAABF+SURBVGhDvZcHdJTVtsfjJSqKSkCSKZmaTDJ9MjPpmWTSJz2TQoc06UiTLi2gIlUSapBAAMFyEUHwLisQpHifCqLvLcVnC14BdSkJoPeKzHD+b53zlUxG5KrL+/Za//Xfe59vvu+3z3cmJSTkT4h7Q3uFDZX2r380Vtm03Rq9/1SareOzDHvXtzkJ+DYnEZ+5HV3vplo69jv17Y/GKJsKwsMqFL3v0IT26tU3PDy81mDQv+iwOz5OSkq6mpycfNXhcJw1GI37IyIiakJDQ/sGP+9PCQo9TimZut8e2y6Ach6QZws1p2+y45nOZsaj2eUkSTbLDaPJBJPJBLPZzGSyWGCxWBAXF4eE+AQkOZ0/xemim3vfcbskmOEPBQWfpZE3fpoR1/ltdjxhYFnOnk7BszkP7FG9lmYjtQlGpJqNUGmiodNooY/SQqlWQ63WwKjRQqtRQ6eLhl4fC5vRiHSzFQ8UJVxx2VTeYJ7fFbM0ssZPxaMh7Gg3HOtlOomw019nOsnXmQ5WX8h0YmuqEWUGJUosWpgVCmQZNRifb4czWoWIAXIkqOUo1smhlskRIZNBJpdDo9GgyOXEzEGJWPVAInFE3b/gtpCQ24LZbhn0vB5OMJ+hu8lEAYNcAGWeFY+vs5y86DXx+KC2AG7lAORqFRiZoMMjlSZsHJeOlXUZSJJLUBorx5hECRqSZXAopJBFyCCRSCCXyWCL0WByeSKax7uQbopCRFifhmDGX43BkgF1n6THdYmAWU4G1A0aCMsr04mLVG4Huei2kwujKvByy0PwaPtjbKYBq0YmYN/iYpzeOQt7GoejLkGLB11SzC+IxBS3FIMsMriVMpgiFTBrVHDFqlBhj0bjyESUJuphjdJel4fdlR/M+ouYqZY2CrACmLC7FI5zO+eZ3DqDd9vJxUwH707smVqNxye40ZAUicfrk7B2jBPPzSvByU1jcWx9A1omZmF2QTQeylVhVLoUJWYpXJESmGVSqCOl0CoiUWiIRBO9R7YVaYZojPJEvxjM2yNmqKSNgbsrwHA7y+duB6svZPDANHc7mNia24FPc+Ixf3oZRuXpMCZFiZ0zcrDpQTcWD7fjlRVVeHl5JTZPSMD0fA2GJChQl65FkUkBvVQKeXgEFBERiImUoCHHjMkFFoyI08BrUKLUriZhfW6XBXOzGCy5v+4igwo4DnzNgfKAvHPQdjoIl6fHEcHfqHJhVn0q6lM1qElQ4IV5RWidW40ReSa8tHIYXlzixbgkCR4us2FxXQEqXHoMtClRZZEhQyOFTqaEU6eEUSnHIGcMlpRYsGyEHdlGDQoSlOOD2dkX9myqtZMBZtgJhaCggbvKQdt5UM7PCzkbwo7zGZy2jM4lcxtS0JBvQH16LN5rnYyTzTV4fmE53tkyDmuG2lFvC0fzuEysmFiEyiQ1PDEyjHXLMTpJikS1CqYoDSIHSFDt0GDJEBO2Tc/FA2kxmFgY/Wowf8jbyaaOHrtIgWjOAwU6y102IsCKSqeKY/7IhHw8Mq0Q8yfkorEuBZ/tmonTGybh7O7ZOPXkaMzLj8Lo+HAsH2bDrjnFaGlIxEpvFB7OkWGwWYIYuQwKiRwekwIziqPQNseNx70W7J7mxr4lWZd7wE9XShrFXQwC7wlI4QJEhwjqfcX71IZsPDQmF9PH5mH5NA+++utcvLt+Iv67bRpeX16N8YkS1CZIsHKYA4dWj8GBRVVoqlRjlkuKYWY5LOES2OWRmF8dh9nF0VgzwoHJWXo8OsKODZOd10T4OwbcrVn1UFb3brps5CuXjRtABOrO6RpzQWlWcr7QhSvbWnDtvXfhu3gBNCY0eDCxIQeFbiuGZNlxoukBvL6kDP+zYzL2LSzH+Phw1FplmJgRgwNLKvHC7Hw8Ua7CLLccY1PVGGRUoiFZg8YqMyZlxaAijh4dHfYvzcfmOXndb0Az3rnDvaMC7xUnirvXE5AHdtl4CXkcvh5YyKBvFtOnDMaY2kyMGe5CSVos9j4yEn/fUIOPdk/DG6uGYkGZEbMKYzC/VINVI6zYONqJZeVqTEyTYk6xFm0zc7BpQhrmFqowMiUadmkENo5LxmsrizG5XP8xt/v3361xPlOF+GeqMOExjwj2jzRrEDSnfwhKtZCu5hW4cfVqD+iLXQR/e/9ntLZfw8TpD2FYdRJqq+woSVFg+ahCnGkdh/ZVw3ByTQ32zi3GmsF2TE5TY1qOHq3TMrFiuA3jkiKxpsaMD58dj0NNg7BihBMLquxoneTEy8vy0To3H94MHfe7oL9bVW9/2kscT1fA+XQlXh6UzANaCfM0QVYGTfMvUy3k8tZNPcBfOvMzxu/4EYmNl5G0+Apz99gnUVXiwHCvHfWeGFTYlTi6djQ+f24Gjq2uxbNTPVheqsfUNAUeH2pHy6R0zC/WYXaeGsuqTdgyORPLa1NRbY9GsikaYz0GNGTHYmmDEznCj1HD0uwz9t1eQuHpILUrCzlYHvrLFAptxZeCUq3obF4esOM3MG47B56w+DISF19GAs0bLyN59gcYXJmMQd5EDC2xosQhwZSqNHzxwlycbh2Pg0ursWliKh4fbMCy4SbMKtBirkeBMSky5KkikC4ZAGe/AdBJpNBq5Mh1GjCx3ITdj5UjvF8fDTs+cbvKSdxuL3HsroB9dwWobxjnIl+mmMmXqRYGTPNzfH2+wkOEY0Phy5quisBU8Yu6ReuiEeNRWmJHYYEFVbkG5CapsXdZA77YMxOvrBiBzRNdWD7MhJlFURhol2J0ugxlZgmK9HIU6uVwxKqQ7IxGlkuLmmobNj/mxbnDDyCsz1/CQu6Ll3jtu7wIlmtbOT50W8m5ZApOh7CA+rlkE/nhby+Kuz+27QfEL+oK0GXEN16GM6CXPOt9eDxO5ObqUVJihic9CsMy4tDePAoHlnqxss6K2YUqVBklKNRFwGuOwAPJGoxI0iLBFIk4iwI2QyScNjXSE6NQVWTC92+YUVvUtz5EPtzcFPdUOTh5mdMBbE+VkeWTM0TojmQzOlLMOF/pEeEPnvmZgd5c3BCCUsfvRna2Edm5BhQXmpGdoMPAPCuebvRi//wiPD7EhDkeFeZ5NHjMa8DYvGgk2ZRIjlcjya6E3ahEnFkFh1WFg80x8L1lwBNTIppDouemttt2lsO6s4wEDmHdWUpo/+18Oxg8r0trlokDlDxxBY6FXd1aFJDfRGn1q5GTo0c+PUoVTniLzGhtHI7z+xrx3taJOLRyMA6tGITFI53wpGmQ79KhNCcWhVk6eNwxyEiJRetCPXwn9cR30oAXlileDDGuzu2w7SzDzWTdUUqGLc0lHYlG8kWikXQkmfDT6XcY/Mdf+2Ff2MVE4YT81upE0qQDKKtwo2aQCzUDk7FiShk+27MAZ9qm4aOnZqBtZhEqC2Ix0GvDwGIzqousqPTYUF1ixVttRvhOxhAq/8lYfL5X2xFi2VFCbDvKQGVlKmU57dOc9g56HWyAL5JM4s/8Ix9dR9zCTk4LeF/YyUA5D+wF9ruQMOd/MWTCXIwekoEpw/Jx7uXV+Oj5xdg2rxINVU40DE5F/ZBUjKxMwcjKVKycGY9vXtHDd0JHfCdimPtP6vDdK9quEOv2Uli2lxDqv6bcdYX4IsFAPo/XE+H4tBz5CbYFnaIE2B69m+RsWD5Pn3ECpZO3492jB7Fv4yzMGluABVNy8diMTKxf4CYH1ibj7F4LKKzvRBTxn4iG/4SO1Sw/qUOIeXsxsbAhAlUCS1sJy81txcTUVkyaR6Xg83iDOMCmw//qASvIeos6eE3o0XsJQUG7YQVFcToZTdfhO64l/pNRLA8xbijoMrUVETMFbisBzambtxWzmvZN24pIUkshPnCZ4Lt4nj3oxfeuwTq/E5b5l5hTEOaBeZAL11qCrjv80XWe/gqDorC+4xriO6EFFTeAlvWYcznrhehWZnVQSCrjtiIigm8rFkX7VHOnuvCvU2+zZ13ousGAOHFwN1fwWnB9CWcv+tk9yeW/Myj/cQ0D7JaK0F53X0WoPtsT2RGieNC537S1GCYe1rS1qEdu3FpIqFh/azFO7d0ivu76rVdgnn8J5vmdvP9+eVZfFu934/Ml8B1Xwx8k33EVfMeUxHecSiXWh9ZJ2kOkQ01NHBwHy4bhaypDawExMi8kVEObvOID95/+GaZ5l2Caz2seB8V6/0bCdftPXxPv538nlfiOK4ifAVJXUGgKy2rOeR1X4olJfZtD+qZG1lNIBtpaCCo2TKsgrseJq9+++IH40LrWqzDOuySKQhnnfS+CBq71vOYS6lqviPch3z4vgPKKJL5jcsK5An7Wo7UC/uOcytN7e0N63RUaxuC2FEK/xcOGMLC8gFAPFO3Ra3KfrcPVn39kDz7feQN5K7tgmPc9Azc8zHl3fkns0WuEXt6qLpzvusHucfXaj/C/k0xhOdA3ZSyn7g90Jjm/LiMaSS8N+3NaOSOx3bClgActgP5JD2H1k0KP67Oa7y19q0XcPTpEbesVBvcL8QMEqqb1CvuMEJc/WcJDUTgpYTomo72AWkr8x2Sgov3TWwecEf+dDMtVTdU/ScE5xW7OJ921p0efrW3meutP7RIhaOw7dQ05KzoR+/D30D/8veiCarZcxr6AM0/jhQ+2obOdHg8ROEAS4j8WWHPyvylFTUHvOnGAv/QODdM1ZXfFbM4nVAyQh6Qey4uuUQ/s0TdBj0BgnL3gxxsf/ox1b/wT6w/9E/tO/dRjx2lcvfYDlp5swfMHjfC9GUF3mQLzuQR+lguKgP/NCPiOhhMquiYeHyH6l0Y1ClCxLR7EtOSR2JZ8MG32QMfXuk15bAhax/DrmbtHkBc+fq0H4K3ivy68j8xdI0jmVjehcKKODiBMYh3OxMPDd/R+OgC2zbl3ew94GvQtRK3O6hTAYjblgznL83rUFFqs6RpfZ+0aiaUnWhjgV1e/EYFpTnvr3nkK8W0V3Gc35eHcG3IGxIENoAP0zNtp3mONSSX5S8/dF6JfSVSjjoeN3pRLRHDmgrg6eiNdZ29EzGlft5ET7QnOrQf2csisZ5zwHe1P/G9SsP4UlIfux+dU/Xt6ez+yqL53YzB3j1DOTT4jQAgS4HUbc3kFrgfXgT3h+lxEbchh8DR3tmTh3OtS+HkoBthOIfvDz2BpHUZYr70ffEf7Mf/s2fu+COb9RYT2763RrnJ3RW/IhSD60ECnMJxnEwGMOqdstiYouI7ekIOmPQZCgfwMLIxcb+9LfExhfK8voX79yH2sR/XdS/d1aX7t6ATHvUnSeu36bEIlPJRTLqLX53DakIOo9TnovoZbo7XYX89dE/i59CddPFQ3HJf35YH7wif6vcR35D7mXtftFcGct4z+RVGL6cNvJu26LBFS7K/L/sV1gjTrsgj9DNWefVEcmADYfh+u887B3kN8R+6lQ3E6ci8W1t65OJjvN0VYkaaRga3L5iE4pxLANGuzSNQ6OlQ2k7jO14JTDd2WwIAC5W+nsD17viN9COsfuQeL6m6/9Zf238XdlgEVquXpXZq1WSKIdm021GsziWZtJqG50NOuzWJ9KlrTzwTW517tz+AoWE/1ge/I3YT69cN3Ed/hu8h3B+/uqi0IrQ/m+UMR2q+3RrEouYMBNmcSTTPva7M4yOZMom52E2FNlLjuJtN3Wjg4Bno3KCQD53qcH76LOt7d0vuMRnLbb/vC/p7oW6huFMBUzW6iac5koKommnMu5Oombo3KtTEF517tR3eZEw/qO9xbhPYdvpN8d+COroW1oX/svP/WoG/j/mH67RSUQgZK+UQGG0DZlMHWVE1u1m/9q4YB+g73ptCcDt0p5t8duL1zYW2vxrA+t4UFP+8/FnSQexKl9bKZ8WcoOANe4xbF9dxI25BC4btFwQ/dQXyH7sChNbe3T6ruNfX/FfxmQYehX/awiqim8AnWdvmCpA46hGJ1Onnu+Uh8dyC065OnQzv2Lgndv3pCr6aagtvq/izo/wNzhZcRKJXIggAAAABJRU5ErkJggg==" InformativeScreenshot="d9db7d3dc8892c330f5315350dde5097.jpg" Reference="r4CcKDcv1U6VLnJpde4yng/UttyMP6ztkqDJ01ZcyUJQw" Selector="&lt;html app='chrome.exe' title='European Dynamics - Notice &amp;amp; Tender Documents' /&gt;" Version="V2">
+                        <uix:TargetApp.Arguments>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.Arguments>
+                        <uix:TargetApp.Url>
+                          <InArgument x:TypeArguments="x:String">
+                            <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_153">string.Concat("https://www.etenders.gov.ie/epps/cft/listContractDocuments.do?resourceId=", currentResourceId)</CSharpValue>
+                          </InArgument>
+                        </uix:TargetApp.Url>
+                      </uix:TargetApp>
+                    </uix:NApplicationCard.TargetApp>
+                  </uix:NApplicationCard>
+                  <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" ContinueOnError="True" DisplayName="Tender's documents list download accepting" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="480.8,838.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" OpenMode="Never" ScopeGuid="face6e83-1df5-491e-bc51-38e0c44f1965" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Сделать" sap:VirtualizedContainerService.HintSize="510.4,765.6" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="4" DelayBefore="1" DisplayName="Click 'Proceed without associa…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="480,48.8" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="face6e83-1df5-491e-bc51-38e0c44f1965" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="etenders.gov.ie/epps/cft/prepareAnonymousDownload.do" CVScreenId="98dfcf41-42b3-469e-8e79-7a4e3507e503" ContentHash="9_KSUat3X0KR9ao2fGE6_Q" CvElementArea="487, 344, 309, 47" CvTextArea="504, 357, 275, 17" CvTextArgument="PROCEED WITHOUT ASSOCIATION" CvType="Button" DesignTimeRectangle="489, 345, 305, 44" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='Proceed without association' tag='BUTTON' /&gt;" Guid="a9a9a563-b108-4f9f-8ee6-9a0e247f788d" InformativeScreenshot="77af0c2728b2adca001e8c7146dfd61c.png" Reference="r4CcKDcv1U6VLnJpde4yng/PJeYxREsfE-Ujmj5UEPofg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='About' title='Notice &amp;amp; Tender Documents' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </uix:NClick>
+                          <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="480,668" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                            <TryCatch.Try>
+                              <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="480.8,219.2" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <ui:GetLastDownloadedFile File="{x:Null}" FileResource="{x:Null}" IgnoreFiles="{x:Null}" DisplayName="Wait for Download" sap:VirtualizedContainerService.HintSize="450.4,170.4" sap2010:WorkflowViewState.IdRef="GetLastDownloadedFile_2" Timeout="10">
+                                  <ui:GetLastDownloadedFile.Body>
+                                    <ActivityAction>
+                                      <Sequence DisplayName="Сделать" sap:VirtualizedContainerService.HintSize="480,97.6" sap2010:WorkflowViewState.IdRef="Sequence_16">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ui:InvokeCode Code="var files = Directory.GetFiles(browserDownloadFolderPath, $&quot;*{currentResourceId}*&quot;);&#xA;&#xA;if (files.Length == 0)&#xA;{&#xA; throw new FileNotFoundException($&quot;File for resource '{currentResourceId}' not found in {browserDownloadFolderPath}&quot;);&#xA;}&#xA;&#xA;var latestFile = files&#xA; .Select(f =&gt; new FileInfo(f))&#xA; .OrderByDescending(f =&gt; f.CreationTime)&#xA; .First();&#xA;&#xA;File.Move(latestFile.FullName, Path.Combine(tenderDocumentsFolderPath, latestFile.Name));" ContinueOnError="True" DisplayName="Invoke Code" sap:VirtualizedContainerService.HintSize="449.6,48.8" sap2010:WorkflowViewState.IdRef="InvokeCode_1" Language="CSharp">
+                                          <ui:InvokeCode.Arguments>
+                                            <InArgument x:TypeArguments="x:String" x:Key="tenderDocumentsFolderPath">
+                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_163">tenderDocumentsFolderPath</CSharpValue>
+                                            </InArgument>
+                                            <InArgument x:TypeArguments="x:String" x:Key="browserDownloadFolderPath">
+                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_164">browserDownloadFolderPath</CSharpValue>
+                                            </InArgument>
+                                            <InArgument x:TypeArguments="x:String" x:Key="currentResourceId">
+                                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_165">currentResourceId</CSharpValue>
+                                            </InArgument>
+                                          </ui:InvokeCode.Arguments>
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:InvokeCode>
+                                      </Sequence>
+                                    </ActivityAction>
+                                  </ui:GetLastDownloadedFile.Body>
+                                  <ui:GetLastDownloadedFile.DownloadFolder>
+                                    <InArgument x:TypeArguments="x:String">
+                                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_161">browserDownloadFolderPath</CSharpValue>
+                                    </InArgument>
+                                  </ui:GetLastDownloadedFile.DownloadFolder>
+                                </ui:GetLastDownloadedFile>
+                              </Sequence>
+                            </TryCatch.Try>
+                            <TryCatch.Catches>
+                              <Catch x:TypeArguments="s:TimeoutException" sap2010:WorkflowViewState.IdRef="Catch`1_3">
+                                <ActivityAction x:TypeArguments="s:TimeoutException">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="s:TimeoutException" Name="exception" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="509.6,97.6" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:Continue sap:VirtualizedContainerService.HintSize="479.2,48.8" sap2010:WorkflowViewState.IdRef="Continue_1">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:Continue>
+                                  </Sequence>
+                                </ActivityAction>
+                              </Catch>
+                              <Catch x:TypeArguments="si:FileNotFoundException" sap2010:WorkflowViewState.IdRef="Catch`1_4">
+                                <ActivityAction x:TypeArguments="si:FileNotFoundException">
+                                  <ActivityAction.Argument>
+                                    <DelegateInArgument x:TypeArguments="si:FileNotFoundException" Name="exception" />
+                                  </ActivityAction.Argument>
+                                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="509.6,97.6" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <ui:Continue sap:VirtualizedContainerService.HintSize="479.2,48.8" sap2010:WorkflowViewState.IdRef="Continue_2">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                    </ui:Continue>
+                                  </Sequence>
+                                </ActivityAction>
+                              </Catch>
+                            </TryCatch.Catches>
+                            <TryCatch.Finally>
+                              <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="480,96.8" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </Sequence>
+                            </TryCatch.Finally>
+                          </TryCatch>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="bRuL_2QJtUqF2-AzC6NDuQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAFoSURBVDhPY2CgNuDk5pb09PE/EJOQ+jU+OeMfCIPYIDGQHLp6FKCtq18Yl5j2Kz454398cvrf8Ki45yERsY+gBv0HyYHUoOsDA5AESGFcUvoffUPjWiYmJmaQuISktAPEQDj+h2EIyGlxiem/QZr5+QXUYeKm5lY9YVFxz9AMALsExTsg/4EkQDbDxERExUzRNSJjkB64ATHxKd9AfoY5GwQkJKXsA4LDr4JwbELqd3QDQAELNwDkL1CAwQXQgL2T6wpkzbGJqT9BeuAKYKEMw6CwCA6LvmtgZFIPchUnJ5e4salFh7WtwxwFReVQkGUoBkC8gOlPEFZRVY+DK2RgYAAZCPIuihdggYgNW9rYz0Q2ABTQIHGUQIRFI7JGK1uH2RpaOtmSUtJOMHWgKAZ5DyMaQQCWkGAGyCsqBcPkQM4G2QzSjDUhwYC2rn4RLCnHJaX9DouKfQoJsPS/YDF8SRkGKMpM5AAAbhv5+QeyRmkAAAAASUVORK5CYII=" InformativeScreenshot="473cda21b2786d70a9ef8cf3654b8585.jpg" Reference="r4CcKDcv1U6VLnJpde4yng/9C9rBF9zc0OKnfKyL66IFw" Selector="&lt;html app='chrome.exe' htmlwindowname='About' title='Notice &amp;amp; Tender Documents' /&gt;" Version="V2">
+                        <uix:TargetApp.Arguments>
+                          <InArgument x:TypeArguments="x:String" />
+                        </uix:TargetApp.Arguments>
+                        <uix:TargetApp.Url>
+                          <InArgument x:TypeArguments="x:String">
+                            <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_159">string.Concat("https://www.etenders.gov.ie/epps/cft/prepareAnonymousDownload.do?resourceId=", currentResourceId)</CSharpValue>
+                          </InArgument>
+                        </uix:TargetApp.Url>
+                      </uix:TargetApp>
+                    </uix:NApplicationCard.TargetApp>
+                  </uix:NApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </ui:ForEach.Body>
+            <ui:ForEach.Values>
+              <InArgument x:TypeArguments="sc:IEnumerable">
+                <CSharpValue x:TypeArguments="sc:IEnumerable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_113">resultData.AsEnumerable()</CSharpValue>
+              </InArgument>
+            </ui:ForEach.Values>
+          </ui:ForEach>
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="480,96.8" sap2010:WorkflowViewState.IdRef="Sequence_11">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+  </Sequence>
+</Activity>
